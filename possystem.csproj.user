@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AdminMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminSales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Loginform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PrintReceipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminReceipts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminInventory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SuperadminInventory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SuperadminMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SuperadminReceipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SuperadminSales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
